@@ -1,0 +1,73 @@
+:root {
+  --font-family-var: "Roboto-Bold", Helvetica, sans-serif;
+  --border-width-var: 1px;
+  --border-style-var: solid;
+  --border-color-var: rgb(0, 0, 0);
+  --border-var: var(--border-width-var) var(--border-style-var)
+    var(--border-color-var);
+}
+
+@font-face {
+  font-family: var(--font-family-var);
+  src: local("/Roboto/Roboto-Bold.woff2") url("Roboto/Roboto-Bold.woff2")
+    format("woff2");
+  font-weight: normal, bold;
+  font-style: normal;
+  font-display: swap;
+  font-variant: normal;
+}
+
+* {
+  font-family: var(--font-family-var);
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-var);
+  background: rgba(0, 0, 0, 0);
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden hidden;
+  margin: 0;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+.youtube-shorts-container {
+  background: rgba(0, 0, 0, 0);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.youtube-shorts {
+  background: rgba(0, 0, 0, 0);
+  width: 1080px;
+  height: 1920px;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-items: center;
+  justify-content: center;
+  border: var(--border-var);
+  border-radius: 25px;
+  padding: 0px 0px;
+  margin: 1.5px 1.5px 1.5px 1.5px;
+  -webkit-user-select: none;
+  user-select: none;
+}
